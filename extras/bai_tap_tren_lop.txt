@@ -1,0 +1,28 @@
+Activity 1:
+Đề: Ai tóm tắt meeting
+"AI tự động tắm tắt các cuộc họp thành bullet point. Bắt action items, người chịu trách nhiệm, và gửi email tự động."
+
+Trường hợp 1: 
+- Khi nào xảy ra: Bỏ sót thông tin quan trọng
+- Chuyện gì xảy ra: Ảnh hưởng công việc do thiếu thông tin
+- Xử lý thế nào: Hiển thị full transcript song song đồng thời highlight phần chưa tóm tắt
+
+Trường hợp 2:
+- khi nào xảy ra: Nhầm deadline
+- Chuyện gì xảy ra: Trễ tiến độ
+- Xử lý thế nào: Highlight các mốc thời gian + yêu cầu xác nhận trước khi gửi
+
+Trường hợp 3: 
+- khi nào xảy ra:
+- CHuyện gì xảy ra:
+- Xử lý thế nào: 
+
+
+Activity 2:
+Precision hay Recall
+1. AI lọc nội dung cho app trẻ em: Recall (đừng sót) - Để sót sẽ để nội dung độc hại ảnh hưởng tới trẻ em
+2. Code autocomplete (kiểu Copilot): Precision (đừng nhầm) - Code sai sẽ gây mất thời gian và sự tập trung
+3. AI đọc X-quang phát hiện ung thư: Recall (đừng sót) - Bỏ sót 1 ca bệnh có thể khiến bệnh nhân mất đi thời điểm chữa trị tốt nhất
+4. AI duyệt khoản vay ngân hàng: Precision (đừng nhầm) - Duyệt nhầm có thể mất nhiều chi phí hơn
+5. AI gợi ý bài hát (Spotify): Cả 2 đều được - Không nên bỏ lỡ bài hát mà nhầm bài hát cũng không sao vì có thể skip
+
